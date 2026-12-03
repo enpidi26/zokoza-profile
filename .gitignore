@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+.scratch/
+.env*.local
+next-env.d.ts
+*.tsbuildinfo
+
+# local testing artifacts
+.playwright-mcp/
+mob-*.png
+desk-*.png
+next.log
